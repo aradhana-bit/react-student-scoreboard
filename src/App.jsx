@@ -13,9 +13,11 @@ function App() {
   ]);
 
   const updateScore = (id, newScore) => {
-    setStudents(
-      students.map((s) =>
-        s.id === id ? { ...s, score: Number(newScore) } : s
+    setStudents((currentStudents) =>
+      currentStudents.map((student) =>
+        student.id === id
+          ? { ...student, score: Number(newScore) }
+          : student
       )
     );
   };
@@ -26,17 +28,16 @@ function App() {
       name,
       score: Number(score),
     };
-    setStudents([...students, newStudent]);
+    setStudents((currentStudents) => [...currentStudents, newStudent]);
   };
 
-  // stats
   const total = students.length;
-  const passed = students.filter((s) => s.score >= 40).length;
+  const passed = students.filter((student) => student.score >= 40).length;
   const avg =
     total === 0
       ? 0
       : Math.floor(
-          students.reduce((acc, s) => acc + s.score, 0) / total
+          students.reduce((sum, student) => sum + student.score, 0) / total
         );
 
   return (
@@ -46,7 +47,6 @@ function App() {
       <h3 className="section-title">Add Student</h3>
       <AddStudentForm addStudent={addStudent} />
 
-      {/* Stats */}
       <h3 className="section-title">Statistics</h3>
       <div className="stats">
         <div className="card">
@@ -65,10 +65,7 @@ function App() {
         </div>
       </div>
 
-      <StudentTable
-        students={students}
-        updateScore={updateScore}
-      />
+      <StudentTable students={students} updateScore={updateScore} />
     </div>
   );
 }
