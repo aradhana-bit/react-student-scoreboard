@@ -6,6 +6,12 @@
 
 <div align="center">
 
+**[Live Demo](https://react-student-scoreboard-pi.vercel.app)** · [Source Code](https://github.com/aradhana-bit/react-student-scoreboard)
+
+</div>
+
+<div align="center">
+
 # React Student Scoreboard
 
 **A React application for managing student records and tracking academic performance.**
