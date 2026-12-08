@@ -4,7 +4,7 @@
 
 **A React application for managing student records and tracking academic performance.**
 
-<img src="https://img.shields.io/badge/ARADHANA%20%7C%20PROJECT-98334A?style=for-the-badge" alt="Aradhana project" />
+<img src="https://img.shields.io/badge/STUDENT%20SCOREBOARD-2563EB?style=for-the-badge" alt="react-student-scoreboard theme" />
 
 [Repository](https://github.com/aradhana-bit/react-student-scoreboard) · [GitHub Profile](https://github.com/aradhana-bit)
 
