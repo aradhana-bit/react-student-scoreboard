@@ -1,15 +1,14 @@
+<div align="center">
+
 # React Student Scoreboard
 
-<p align="center">
-  <strong>A component-based React application for managing student records and tracking academic performance.</strong>
-</p>
+**A React application for managing student records and tracking academic performance.**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-</p>
+<img src="https://img.shields.io/badge/ARADHANA%20%7C%20PROJECT-98334A?style=for-the-badge" alt="Aradhana project" />
+
+[Repository](https://github.com/aradhana-bit/react-student-scoreboard) · [GitHub Profile](https://github.com/aradhana-bit)
+
+</div>
 
 ---
 
