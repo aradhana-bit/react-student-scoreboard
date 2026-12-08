@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src="README-BANNER.svg" alt="react-student-scoreboard — Building ideas into reality" width="100%" />
+
+</div>
+
+<div align="center">
+
 # React Student Scoreboard
 
 **A React application for managing student records and tracking academic performance.**
